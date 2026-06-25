@@ -1,0 +1,18 @@
+Mere AdMob account ke real Ad Unit IDs ye hain:
+- App ID: <YOUR_ADMOB_APP_ID>
+- Banner Ad Unit ID: <YOUR_BANNER_ID>
+- Interstitial Ad Unit ID: <YOUR_INTERSTITIAL_ID>
+
+Project me jahan bhi ye test IDs use ho rahi hain — 
+AndroidManifest.xml, build.gradle.kts, .env files, ya Kotlin code me:
+- ca-app-pub-3940256099942544~3347511713 (App ID)
+- ca-app-pub-3940256099942544/6300978111 (Banner)
+- ca-app-pub-3940256099942544/9214589741 (Adaptive Banner)
+- ca-app-pub-3940256099942544/1033173712 (Interstitial)
+
+Unhe upar diye gaye real IDs se replace karo, is logic ke saath:
+- Test IDs sirf debug build me rahe (BuildConfig.DEBUG check)
+- Real IDs sirf release build me use ho
+- AndroidManifest me APPLICATION_ID bhi update karo
+- .env file me real IDs daalo, hardcode mat karo
+- Replace karne ke baad confirm karo ki koi test ID release path me reh na jaye
